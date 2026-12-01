@@ -21,32 +21,33 @@ It all began at the Black Raven Inn, with four strangers and a job from a man na
 
 ## Where are they now?
 
-
 <div class="campaign-status">
 
-<p><strong>📍 Delmunster, Falkovnia</strong> &nbsp;&nbsp; <strong>⚔️ Level 5</strong></p>
+<p><strong>📍 Silbervas, Falkovnia</strong> &nbsp;&nbsp; <strong>⚔️ Level 5</strong></p>
 
 <p>
-Ravenlost arrived in Delmunster expecting a safe place to rest, only to
-discover a village of barefoot townspeople, suspiciously abundant
-harvests, and a horrifying secret beneath a condemned church. After
-infiltrating a procession of seemingly hypnotized villagers, the party
-battled a monstrous organism that had assimilated nearly the entire
-town. They destroyed the creature and rescued Matteo and Annie, the
-village's only known survivors.
+With an undead horde approaching Delmunster, Ravenlost fled downstream
+with Matteo, surviving attacks by undead birds and clearing a river
+blockade guarded by undead Talons. In the seemingly abandoned town of
+Silbervas, the party encountered mysterious wax creatures, discovered
+enormous footprints, and spotted an eerie green light emanating from
+a manor. An encounter with a platoon of Talons led to an improvised
+family, a disguised halfling, and some rather creative use of
+Commander Korath's authority.
 </p>
 
 <p>
-<strong>Next:</strong> With Delmunster eerily deserted, Ravenlost awakens
-to find warning braziers burning along the distant Stone Spine Mountains.
-An undead horde may be approaching, Lady Estella Godfroy has requested
-their assistance, and Commander Korath remains a troubling connection
-to Bia's past. With her family still missing and Lekar still ahead,
-Bia and Ravenlost must decide where to go next.
+<strong>Next:</strong> Having reunited without a confrontation with
+the living Talons, Ravenlost has decided to return to Silbervas and
+investigate the mysterious manor. What are the wax creatures, what
+left the enormous footprints, and what is the source of the green
+light? With an undead horde on the move, Lady Estella Godfroy's request
+for assistance unanswered, and Bia's family still missing, the party
+has yet to reach Lekar or uncover Commander Korath's connection to
+Bia's past.
 </p>
 
 </div>
-
 
 ## Follow our adventures
 
