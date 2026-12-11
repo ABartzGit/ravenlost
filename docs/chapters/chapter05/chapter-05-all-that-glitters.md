@@ -182,7 +182,7 @@ Whatever had passed through the woods wasn’t something the party chose to purs
 
 ---
 
-## All that glitters
+## The fortune that melted away
 
 Matteo’s coins had melted. Instead of sixty-four gold coins, he now had a hand encased in wax, which extended up to the middle of his forearm. The pocket that had once held his fortune was now full of wax, and his trousers were stuck to his leg.
 
@@ -190,7 +190,9 @@ Attempts to pull some of the wax away also ripped away skin. While Matteo howled
 
 Taking pity on Matteo, Elisandra healed his wound
 
-Fortunately, the wax did not appear to be growing. Jain suggested cutting off his arm and potentially his leg. But the party eventually settled on trying heat and steam. Bia boiled water, and she and Elisandra held Matteo over the heat until the wax softened enough to peel away. It took a considerable amount of time, but the plan worked.
+Fortunately, the wax did not appear to be growing. 
+
+Jain suggested cutting off his arm and potentially his leg. But the party eventually settled on trying heat and steam. Bia boiled water, and she and Elisandra held Matteo over the heat until the wax softened enough to peel away. It took a considerable amount of time, but the plan worked.
 
 Matteo was now considerably poorer and in need of another pair of trousers. Cadric supplied a replacement outfit: a Barovian tax collector's uniform.
 
