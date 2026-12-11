@@ -146,9 +146,9 @@ Stepping back away, she noticed a stone brick on the base of the statue near her
 
 “Hey guys, I found a hole,” Elisandra said. “Is it mine? No.” 
 
-“Fuck yeah!” said Jain. “You said hole and I came running!”
+“Fuck yeah!” said Jain as she ran to Elisandra. 
 
-Ignoring the ladder, Jain jumped down the hole.
+“You said hole and I came running!” Then, ignoring the ladder, Jain jumped down, because hole.
 
 Elisandra then followed her down, severing her connection with Bia.
 
