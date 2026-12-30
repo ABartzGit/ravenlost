@@ -296,8 +296,6 @@ There was little time for further conversation. Jain and Elisandra were still do
 
 “Why would they go downstairs?” Cadric asked. But he already knew the answer. 
 
-Bia suggested to Matteo that he leave the house and wait for them outside. He liked this idea. He was done with the manor. 
-
 ---
 
 ## Would you like to abstain?
