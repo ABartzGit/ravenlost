@@ -2,7 +2,7 @@
 
 > *Undead birds. A fortune in wax. And a family that didn't exist yesterday.*
 
-<img src="../../../images/chapter-05-all-that-glitters.png" alt="Bia and Elisandra hold Matteo's wax-covered arm above a steaming cauldron at a moonlit lakeside campsite. Jain crouches nearby with a dagger at the ready, while Cadric watches from the background, playing his lute." class="chapter-art">
+<img src="../../../images/chapter-05-all-that-glitters.png" alt="Elisandra, posing as an exasperated mother, gestures toward Matteo and a magically disguised Jain as she pleads with a skeptical Talon officer. Seven additional soldiers watch the fictional family on the deserted cobblestone streets of Silbervas." class="chapter-art">
 
 ---
 
