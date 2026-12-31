@@ -30,9 +30,11 @@ And Jain would have another opportunity to employ her newfound technique inside,
 
 They entered a sitting room, which was coated in wax, as were the furnishings and several of the doors. Cadric announced their arrival, but nobody answered. Matteo stayed close to Bia as the party explored.
 
+Jain once again attempted to create a fart flame to melt the wax, but this time, it backfired on her, and she was left with soiled pants.
+
 Beyond a translucent barrier of wax, a figure disappeared into the darkness. Bia called out to Felicity. Instead of an answer, the party heard the sound of a distant piano.
 
-To their right, they entered a cramped servants' area. In there, they found cleaning supplies, a bucket of water with wax floating in it, and a wax-covered figure resembling a middle-aged man. 
+To their right, they entered a cramped servants' area. In there, they found cleaning supplies, a bucket of water with wax floating in it, and a wax-covered figure resembling a middle-aged man. Jain took the bucket, excused herself, and left to clean her pants. She returned shortly after having some success, though not complete success. 
 
 Cadric attempted to get a response from the figure. He also searched the figure's pockets without success.
 
