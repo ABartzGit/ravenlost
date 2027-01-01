@@ -23,29 +23,32 @@ It all began at the Black Raven Inn, with four strangers and a job from a man na
 
 <div class="campaign-status">
 
-<p><strong>📍 Dukov Manor, Silbervas, Falkovnia</strong> &nbsp;&nbsp; <strong>⚔️ Level 5</strong></p>
+<p><strong>📍 Beneath Lekar, Falkovnia</strong> &nbsp;&nbsp; <strong>⚔️ Level 5</strong></p>
 
 <p>
-Ravenlost investigated Dukov Manor, encountering enchanted wax figures,
-a ballroom of dancing aristocrats, and a mysterious creature promising
-freedom from earthly suffering. After rescuing Ruthar Dukov from his
-wax prison, the party confronted the creature beneath the manor.
-With Cadric encased in wax and Jain and Elisandra unconscious,
-Bia and Ruthar narrowly secured victory. The party survived and
-completed a much-needed short rest. Ruthar revealed that Commander
-Korath killed Saint Luthera the Shepherd six weeks ago, around the
-same time the undead hordes began appearing.
+Ravenlost reached Lekar as the city prepared to defend itself against
+a third undead horde. After reuniting Matteo with his father and twin
+sisters, the party discovered that Bia's sister, Mira, leads an
+underground resistance known as the Flock. With the help of Mira
+and Sven, Ravenlost infiltrated the cathedral of the Shepherd,
+now a Talon prison called the Confessional, and rescued Bia's
+father, Tobin, and three other prisoners. The party escaped through
+the city's culverts as a bell tolled and yet another church went
+up in flames.
 </p>
 
 <p>
-<strong>Next:</strong> Ravenlost has yet to decide its next destination.
-Bia wants to visit Hunger's Hallow to discover the fate of her village
-and search for her stepfather and stepsister. Meanwhile, an unidentified
-bangle recovered from the wax creature awaits examination, Lady Estella
-Godfroy's request for assistance remains unanswered, and the undead
-continue their advance toward Lekar. Did the Shepherd's death bring
-about the undead invasion, or are the hordes following Commander Korath?
-And what is Korath's connection to Bia's past?
+<strong>Next:</strong> Ravenlost must get the rescued prisoners to
+safety and reunite with Mira. What became of Lekar's defenders,
+and what happened to the creatures sealed beneath the burning
+cathedral? What's the connection between the floating eye that 
+Dave Ollie told Ravenlost about and the statue of Ruthar in
+Silbervas? With forged travel passes awaiting use, the hospital
+still ahead, Lady Estella Godfroy's request unanswered, and
+Commander Korath's connection to Bia's past still unresolved,
+there is plenty left to investigate. And Ravenlost would very much
+like to know where the Talons are keeping that 20,000-gold bounty
+on Bia's sister.
 </p>
 
 </div>
