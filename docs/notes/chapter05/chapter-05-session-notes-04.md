@@ -196,4 +196,4 @@ Notable exchange: When Cadric jokingly asked for payment for healing Tobin, Bia 
 
 ## Next
 
-Get Tobin and the three rescued rebels back to safety and reunite with Mira. Determine what happened to the cathedral, its crypts, and Lekar’s defenders during the battle. Discuss the forged travel passes and the route to Old Lekar and the hospital. And, of course, find out where the Talons are keeping that 20,000 gold.
+Get Tobin and the three rescued rebels back to safety and reunite with Mira. Determine what happened to the cathedral, its crypts, and Lekar’s defenders during the battle. Find Ruthar and ask about the floating eyeball depicted in his statue. Discuss the forged travel passes and the route to Old Lekar and the hospital. And, of course, find out where the Talons are keeping that 20,000 gold.
