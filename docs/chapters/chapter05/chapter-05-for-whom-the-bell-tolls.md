@@ -496,6 +496,8 @@ With Bia carrying her injured father, Ravenlost, Sven, and the three other rescu
 
 Two families had been reunited, and Ravenlost had managed to get Tobin out of the Confessional while Lekar prepared to meet the horde. They had also left another burning church in their wake.
 
+Dave Ollie told Ravenlost about a floating eyeball, which sounded a lot like the eyeball depicted on a statue of Ruthar in Silbervas. Could he tell them more?
+
 But what the fire meant for whatever the Shepherd had sealed away in the crypts beneath it remained to be seen.
 
 Also not lost on the group is that, somewhere in this town, there’s an extra 20,000 gold waiting to be awarded … or taken.
